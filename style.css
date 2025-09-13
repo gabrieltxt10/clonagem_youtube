@@ -1,0 +1,45 @@
+body {
+    padding-top: 56px;
+    /* espaço p/ navbar fixa */
+}
+
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    position: fixed;
+    top: 56px;
+    left: 0;
+    padding: 1rem;
+    background-color: #fff;
+    border-right: 1px solid #ddd;
+}
+
+.content {
+    margin-left: 240px;
+    padding: 1rem;
+}
+
+@media (max-width: 768px) {
+    .sidebar {
+        position: fixed;
+        left: -240px;
+        transition: left 0.3s;
+    }
+
+    .sidebar.show {
+        left: 0;
+    }
+
+    .content {
+        margin-left: 0;
+    }
+}
+
+footer {
+    margin-top: 2rem;
+    padding: 1rem 0;
+    border-top: 1px solid #ddd;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #666;
+}

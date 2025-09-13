@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm fixed-top">
+    <div class="container-fluid">
+      <!-- Botão toggle sidebar no mobile -->
+      <button class="btn d-lg-none" id="menu-toggle">
+        <i class="bi bi-list fs-3"></i>
+      </button>
+      
+      <!-- Logo -->
+      <a class="navbar-brand fw-bold ms-2" href="#">YouTube</a>
+
+      <!-- Barra de pesquisa -->
+      <form class="d-none d-md-flex mx-auto w-50">
+        <input class="form-control rounded-start-pill" type="search" placeholder="Pesquisar" aria-label="Pesquisar">
+        <button class="btn btn-outline-secondary rounded-end-pill" type="submit">
+          <i class="bi bi-search"></i>
+        </button>
+      </form>
+
+      <!-- Ícones -->
+      <div class="d-flex align-items-center gap-3">
+        <button class="btn btn-light rounded-circle"><i class="bi bi-mic"></i></button>
+        <button class="btn btn-light rounded-circle"><i class="bi bi-bell"></i></button>
+        <button class="btn btn-light rounded-circle"><i class="bi bi-person-circle fs-4"></i></button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Sidebar -->
+  <aside class="sidebar bg-white" id="sidebar">
+    <nav class="nav flex-column">
+      <a class="nav-link active" href="#"><i class="bi bi-house-door me-2"></i>Início</a>
+      <a class="nav-link" href="#"><i class="bi bi-lightning-charge me-2"></i>Shorts</a>
+      <a class="nav-link" href="#"><i class="bi bi-collection-play me-2"></i>Inscrições</a>
+      <hr>
+      <a class="nav-link" href="#"><i class="bi bi-archive me-2"></i>Biblioteca</a>
+      <a class="nav-link" href="#"><i class="bi bi-clock-history me-2"></i>Histórico</a>
+    </nav>
+  </aside>
+
+  <!-- Conteúdo principal -->
+  <main class="content">
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+      <!-- Card de vídeo -->
+      <div class="col">
+        <div class="card border-0">
+          <img src="imagens/hq720.avif" class="card-img-top" alt="Thumbnail">
+          <div class="card-body p-2">
+            <h6 class="card-title mb-1">GTA San Andreas | Minigun infinita!</h6>
+            <p class="card-text text-muted small mb-0">Canal GTA SA</p>
+            <p class="card-text text-muted small">1,2 mi visualizações • há 2 dias</p>
+          </div>
+        </div>
+      </div>
+      <!-- Repita os cards -->
+      <div class="col">
+        <div class="card border-0">
+          <img src="imagens/hq720 (1).avif" class="card-img-top" alt="Thumbnail">
+          <div class="card-body p-2">
+            <h6 class="card-title mb-1">RUSSO RODOU GTA 5 EM 60 FPS NO POCOPHONE 1 KKKKKKKKKKKKKK</h6>
+            <p class="card-text text-muted small mb-0">Autoridade Tech</p>
+            <p class="card-text text-muted small">850 mil visualizações • há 1 semana</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card border-0">
+          <img src="imagens/hq720 (2).avif" class="card-img-top" alt="Thumbnail">
+          <div class="card-body p-2">
+            <h6 class="card-title mb-1">Toolbox
+
+BR
+
+Pular navegação
+
+
+
+Give feedback
+
+
+
+Criar
+
+Imagem do avatar
+
+
+iPad Pro M2 (120fps) PUBG HANDCAM 🔥 Smooth+120FPS ❤️</h6>
+            <p class="card-text text-muted small mb-0">CIAO</p>
+            <p class="card-text text-muted small">10 mil visualizações • há 1 semana</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>
+      <a href="#">Sobre</a> • 
+      <a href="#">Termos</a> • 
+      <a href="#">Privacidade</a>
+    </p>
+    <p>&copy; 2025 YouTube Clone</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // Toggle sidebar no mobile
+    const sidebar = document.getElementById('sidebar');
+    const toggleBtn = document.getElementById('menu-toggle');
+    toggleBtn.addEventListener('click', () => {
+      sidebar.classList.toggle('show');
+    });
+  </script>
+</body>
+</html>
